@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aurora Salgados — salgados artesanais, lanches e combos | Cardápio digital</title>
+  <meta name="description" content="Aurora Salgados: pastéis, coxinhas, kibes, doces, bebidas e combos feitos na hora. Preço por unidade, desconto a partir de 5 unidades, frete grátis acima de R$ 199 e pedido pelo WhatsApp.">
+  <meta name="theme-color" content="#fbf4e8">
+  <meta property="og:title" content="Aurora Salgados — salgados artesanais, lanches e combos">
+  <meta property="og:description" content="Salgados quentinhos, doces e combos para qualquer hora. Monte a sacola e finalize o pedido pelo WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/hero.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23c4623c'/%3E%3Cpath d='M32 10c3.6 4.4 5 7.6 8.6 12.2 3.8 4.9 8.2 9.9 9.8 14.9 2.6 8.5-2.2 16.5-11.8 19.3-3.8 1.1-8.4 1.1-12.2 0-9.6-2.8-14.4-10.8-11.8-19.3 1.6-5 6-10 9.8-14.9C27 17.6 28.4 14.4 32 10Z' fill='%23fff3e1'/%3E%3Cpath d='M23 37c5.4-2.4 12.6-2.4 18 0' fill='none' stroke='%23c4623c' stroke-width='3.2' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Lora:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/hero.jpg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+  <!-- ===================== Sprite de ícones (SVG inline) ===================== -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true" focusable="false">
+    <symbol id="i-bag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V5h6v2M6.5 7l.8 13h9.4l.8-13M10 11v6M14 11v6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-card" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3 10h18M7 15h4"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h11v10H3zM14 9h4l3 3v4h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17.5" cy="18" r="1.8"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-snack" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.6c1.4 1.6 1.9 2.9 3.3 4.7 1.5 1.9 3.2 3.8 3.8 5.7 1 3.3-.8 6.4-4.5 7.5-1.4.4-3.2.4-4.6 0-3.7-1.1-5.5-4.2-4.5-7.5.6-1.9 2.3-3.8 3.8-5.7C10.1 5.5 10.6 4.2 12 2.6Z"/><path d="M8.5 14.6c2.1-.9 4.9-.9 7 0"/></symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5Z"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 2.5l2 6.2 6.3 2.1-6.3 2.1-2 6.2-2-6.2-6.3-2.1 6.3-2.1 2-6.2Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7.5 8.5 6 8.5-6"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#catalogo">Ir para o cardápio</a>
+
+  <!-- ===================== Barra superior ===================== -->
+  <div class="topbar">
+    <div class="wrap">
+      <span><svg class="ico" aria-hidden="true"><use href="#i-clock"></use></svg>Peça seu combo pelo WhatsApp</span>
+      <span class="topbar-extra"><svg class="ico" aria-hidden="true"><use href="#i-truck"></use></svg>Frete grátis acima de R$ 199</span>
+      <span class="topbar-extra"><svg class="ico" aria-hidden="true"><use href="#i-flame"></use></svg>Salgados fritos na hora</span>
+    </div>
+  </div>
+
+  <!-- ===================== Cabeçalho ===================== -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Aurora Salgados — página inicial">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-snack"></use></svg></span>
+        <span class="brand-text">
+          <span class="brand-name">Aurora</span>
+          <span class="brand-tag">Salgados</span>
+        </span>
+      </a>
+
+      <div class="header-search" role="search">
+        <svg class="ico" aria-hidden="true"><use href="#i-search"></use></svg>
+        <label class="sr-only" for="search">Buscar salgados, doces, bebidas e combos no cardápio</label>
+        <input class="search-input" type="search" id="search" name="busca" placeholder="Buscar coxinha, pastel, combo…" autocomplete="off" maxlength="60">
+        <button class="search-clear" id="search-clear" type="button" aria-label="Limpar busca" hidden>
+          <svg class="ico" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </div>
+
+      <div class="header-actions">
+        <a class="icon-btn icon-btn--wa" data-wa href="https://wa.me/5511999990000" target="_blank" rel="noopener" aria-label="Tirar dúvidas pelo WhatsApp">
+          <svg class="ico" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+        </a>
+        <button class="bag-btn" id="bag-btn" type="button" aria-label="Abrir sacola" aria-haspopup="dialog" aria-controls="bag-drawer">
+          <svg class="ico" aria-hidden="true"><use href="#i-bag"></use></svg>
+          <span class="bag-label">Sacola</span>
+          <span class="bag-count" id="bag-count" aria-hidden="true">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== Hero ===================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Salgados artesanais &amp; combos</span>
+          <h1 id="hero-title">Salgados <em>quentinhos</em> e combos para qualquer hora.</h1>
+          <p class="hero-lead">Pastéis, coxinhas, kibes, doces e bebidas feitos na hora — para retirar no balcão ou receber em casa. Monte sua sacola, aproveite o desconto a partir de 5 unidades e finalize o pedido pelo WhatsApp.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#catalogo">Ver o cardápio <svg class="ico" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+            <a class="btn btn-ghost" data-wa href="https://wa.me/5511999990000" target="_blank" rel="noopener">
+              <svg class="ico" aria-hidden="true"><use href="#i-whatsapp"></use></svg>Pedir pelo WhatsApp
+            </a>
+          </div>
+          <ul class="hero-trust" aria-label="Diferenciais da Aurora Salgados">
+            <li><svg class="ico" aria-hidden="true"><use href="#i-check"></use></svg>Fritos e assados na hora</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-check"></use></svg>10% off a partir de 5 un</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-check"></use></svg>Frete grátis acima de R$ 199</li>
+          </ul>
+        </div>
+
+        <div class="hero-media">
+          <span class="hero-tag"><svg class="ico" aria-hidden="true"><use href="#i-flame"></use></svg>Fritando agora · das 10h às 22h</span>
+          <div class="hero-frame">
+            <!-- Foto: Unsplash (licença Unsplash) — crédito no rodapé / README -->
+            <img src="assets/hero.jpg" alt="Prato negro com variedade de salgados fritos: mini pastéis, croquetes, anéis de cebola e bolinhos, com molho de abacate ao lado" width="1200" height="1500" fetchpriority="high" decoding="async">
+          </div>
+          <div class="hero-card">
+            <span class="hero-card-icon" aria-hidden="true"><svg class="ico" aria-hidden="true"><use href="#i-truck"></use></svg></span>
+            <div>
+              <strong>Entrega ou retirada</strong>
+              <span>Seg. a sáb. · das 10h às 22h</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Vantagens ===================== -->
+    <section class="perks" aria-label="Vantagens da Aurora Salgados">
+      <div class="wrap perks-grid">
+        <div class="perk">
+          <span class="perk-icon" aria-hidden="true"><svg class="ico" aria-hidden="true"><use href="#i-flame"></use></svg></span>
+          <div><strong>Feito na hora</strong><span>Salgados fritos e assados por encomenda, sempre fresquinhos</span></div>
+        </div>
+        <div class="perk">
+          <span class="perk-icon" aria-hidden="true"><svg class="ico" aria-hidden="true"><use href="#i-spark"></use></svg></span>
+          <div><strong>Desconto por quantidade</strong><span>Leve 5 unidades ou mais do mesmo item e ganhe 10% off</span></div>
+        </div>
+        <div class="perk">
+          <span class="perk-icon" aria-hidden="true"><svg class="ico" aria-hidden="true"><use href="#i-truck"></use></svg></span>
+          <div><strong>Frete grátis</strong><span>Em pedidos acima de R$ 199, para entrega na região ou retirada</span></div>
+        </div>
+        <div class="perk">
+          <span class="perk-icon" aria-hidden="true"><svg class="ico" aria-hidden="true"><use href="#i-whatsapp"></use></svg></span>
+          <div><strong>Pedido pelo WhatsApp</strong><span>Sem cadastro: você monta a sacola e a gente confirma tudo no chat</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Vitrine ===================== -->
+    <section class="catalog" id="catalogo" aria-labelledby="catalogo-titulo">
+      <div class="wrap">
+        <div class="catalog-head">
+          <div>
+            <span class="section-kicker">Cardápio</span>
+            <h2 class="section-title" id="catalogo-titulo">Escolha seus <em>favoritos</em> de sempre</h2>
+          </div>
+          <p class="catalog-sub">São 30 itens entre salgados quentes, frios, doces, bebidas e combos. Filtre por categoria, busque pelo nome e monte a sacola — os valores exibidos são de exemplo para este modelo.</p>
+        </div>
+
+        <div class="toolbar">
+          <div class="tabs" id="tabs" role="group" aria-label="Filtrar por categoria"></div>
+          <div class="toolbar-right">
+            <span class="result-count" id="result-count" role="status" aria-live="polite">30 itens</span>
+            <label class="sort-field">
+              <span class="sr-only">Ordenar itens do cardápio</span>
+              <select id="sort">
+                <option value="destaque">Destaques</option>
+                <option value="menor">Menor preço</option>
+                <option value="maior">Maior preço</option>
+              </select>
+              <svg class="ico" aria-hidden="true"><use href="#i-chevron"></use></svg>
+            </label>
+          </div>
+        </div>
+
+        <div class="grid" id="product-grid"></div>
+
+        <div class="empty" id="empty-state" hidden>
+          <span class="empty-icon" aria-hidden="true"><svg class="ico" aria-hidden="true"><use href="#i-search"></use></svg></span>
+          <strong>Nada encontrado por aqui</strong>
+          <p id="empty-text">Não encontramos salgados, doces ou bebidas com esses filtros. Tente outra palavra ou veja o cardápio completo.</p>
+          <button class="btn btn-dark" type="button" id="empty-clear">Limpar filtros</button>
+        </div>
+
+        <noscript>
+          <p class="empty">Ative o JavaScript do navegador para ver o cardápio completo e montar sua sacola.</p>
+        </noscript>
+      </div>
+    </section>
+
+    <!-- ===================== Como funciona ===================== -->
+    <section class="steps-section" aria-labelledby="steps-titulo">
+      <div class="wrap">
+        <div class="catalog-head">
+          <div>
+            <span class="section-kicker">Jeito simples</span>
+            <h2 class="section-title" id="steps-titulo">Do clique ao <em>salgado quentinho</em></h2>
+          </div>
+          <p class="catalog-sub">Sem cadastro e sem burocracia: você escolhe os itens, monta a sacola e combina entrega ou retirada direto com a nossa equipe.</p>
+        </div>
+        <div class="steps">
+          <article class="step">
+            <span class="step-n" aria-hidden="true">01</span>
+            <h3>Monte seu pedido</h3>
+            <p>Navegue por Quentes, Frios, Doces, Bebidas e Combos. Escolha a quantidade de cada item direto no card e veja o desconto a partir de 5 unidades.</p>
+          </article>
+          <article class="step">
+            <span class="step-n" aria-hidden="true">02</span>
+            <h3>Confira a sacola</h3>
+            <p>Ajuste as quantidades, acompanhe a barra de frete grátis (a partir de R$ 199) e conte seu nome e sua preferência de entrega ou retirada. Sua sacola fica guardada neste navegador.</p>
+          </article>
+          <article class="step">
+            <span class="step-n" aria-hidden="true">03</span>
+            <h3>Envie pelo WhatsApp</h3>
+            <p>Um clique abre o WhatsApp com o resumo do pedido já escrito: itens, quantidades, subtotal e frete. A gente confirma o pagamento, o prazo e a entrega ou retirada.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Chamada para o WhatsApp ===================== -->
+    <div class="wrap">
+      <section class="cta-band" aria-labelledby="cta-titulo">
+        <div class="cta-inner">
+          <div>
+            <h2 id="cta-titulo">Deu água na boca? <em>Peça agora</em>.</h2>
+            <p>Fale com a nossa equipe pelo WhatsApp para tirar dúvidas sobre sabores, encomendas para festas ou entregas — e combine o melhor horário para receber seus salgados quentinhos.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-wa" data-wa href="https://wa.me/5511999990000" target="_blank" rel="noopener">
+              <svg class="ico" aria-hidden="true"><use href="#i-whatsapp"></use></svg>Pedir pelo WhatsApp
+            </a>
+            <a class="btn btn-ghost" href="#catalogo">Voltar ao cardápio</a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- ===================== Rodapé ===================== -->
+  <footer class="site-footer" id="contato">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="#top" aria-label="Aurora Salgados — voltar ao início">
+            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-snack"></use></svg></span>
+            <span class="brand-text">
+              <span class="brand-name">Aurora</span>
+              <span class="brand-tag">Salgados</span>
+            </span>
+          </a>
+          <p>Salgados artesanais, doces, bebidas e combos feitos na hora para retirar no balcão ou receber em casa. Pastéis, coxinhas, kibes e muito mais para matar a fome a qualquer hora do dia.</p>
+          <div class="footer-social">
+            <a class="icon-btn icon-btn--wa" data-wa href="https://wa.me/5511999990000" target="_blank" rel="noopener" aria-label="Falar com a Aurora Salgados no WhatsApp">
+              <svg class="ico" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+            </a>
+            <a class="icon-btn" href="mailto:ola@aurorasalgados.com.br" aria-label="Enviar e-mail para a Aurora Salgados">
+              <svg class="ico" aria-hidden="true"><use href="#i-mail"></use></svg>
+            </a>
+          </div>
+        </div>
+
+        <nav class="footer-col" aria-label="Categorias do cardápio">
+          <h3>Categorias</h3>
+          <ul>
+            <li><a href="#catalogo" data-jump-cat="todos">Todos os itens</a></li>
+            <li><a href="#catalogo" data-jump-cat="quentes">Quentes</a></li>
+            <li><a href="#catalogo" data-jump-cat="frios">Frios</a></li>
+            <li><a href="#catalogo" data-jump-cat="doces">Doces</a></li>
+            <li><a href="#catalogo" data-jump-cat="bebidas">Bebidas</a></li>
+            <li><a href="#catalogo" data-jump-cat="combos">Combos</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-col">
+          <h3>Atendimento</h3>
+          <ul>
+            <li><span><svg class="ico" aria-hidden="true"><use href="#i-clock"></use></svg>Segunda a sexta, das 10h às 22h</span></li>
+            <li><span><svg class="ico" aria-hidden="true"><use href="#i-clock"></use></svg>Sábado, das 10h às 22h</span></li>
+            <li><a data-wa href="https://wa.me/5511999990000" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-whatsapp"></use></svg>WhatsApp: (11) 99999-0000</a></li>
+            <li><a href="mailto:ola@aurorasalgados.com.br"><svg class="ico" aria-hidden="true"><use href="#i-mail"></use></svg>ola@aurorasalgados.com.br</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Pagamento e entrega</h3>
+          <ul>
+            <li><span><svg class="ico" aria-hidden="true"><use href="#i-check"></use></svg>Pix à vista</span></li>
+            <li><span><svg class="ico" aria-hidden="true"><use href="#i-check"></use></svg>Cartão de débito ou crédito na entrega</span></li>
+            <li><span><svg class="ico" aria-hidden="true"><use href="#i-check"></use></svg>Entrega na região ou retirada no balcão</span></li>
+            <li><span><svg class="ico" aria-hidden="true"><use href="#i-check"></use></svg>Frete grátis em pedidos acima de R$ 199</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="footer-note">Este site é um modelo de demonstração. Produtos, preços, prazos, e-mail e o número de WhatsApp exibidos são fictícios e servem apenas para ilustrar o layout. As fotos são de banco de imagens gratuito (Unsplash, licença Unsplash) — os créditos e as origens estão no arquivo README.md do projeto.</p>
+      <!-- CREDITS:START -->
+      <details class="credits">
+        <summary>Créditos das fotografias (Unsplash)</summary>
+        <p class="credits-note">Fotografias sob a <a href="https://unsplash.com/license" target="_blank" rel="noopener">Unsplash License</a>. Cada link leva à página da foto no Unsplash ou, quando a página específica não pôde ser identificada, à página de onde a imagem foi selecionada. A autoria não foi recuperada porque o Unsplash bloqueia o acesso automatizado às páginas de foto; a licença não exige atribuição. Detalhes no README.md.</p>
+        <ul>
+          <li><a href="https://unsplash.com/photos/a-black-plate-filled-with-assorted-fried-snacks-and-dates-s1oeDawprxI" target="_blank" rel="noopener">Unsplash · s1oeDawprxI</a> — hero.jpg (destaque) e combo degustação</li>
+          <li><a href="https://unsplash.com/photos/empanadas-with-french-fries-and-coleslaw-on-table-WZZoAVAahT0" target="_blank" rel="noopener">Unsplash · WZZoAVAahT0</a> — produtos/pastel-carne.jpg e combo quentinhos</li>
+          <li><a href="https://unsplash.com/photos/golden-brown-empanadas-arranged-on-a-white-plate-7ntwSjz8HZE" target="_blank" rel="noopener">Unsplash · 7ntwSjz8HZE</a> — produtos/pastel-frango.jpg e combo pastel + suco</li>
+          <li><a href="https://unsplash.com/es/fotos/un-plato-negro-cubierto-con-comida-frita-encima-de-una-mesa-de-madera-5-ExAR5L2aM" target="_blank" rel="noopener">Unsplash · 5-ExAR5L2aM</a> — produtos/coxinha.jpg</li>
+          <li><a href="https://unsplash.com/es/s/fotos/empanadas" target="_blank" rel="noopener">Unsplash · busca "empanadas"</a> — produtos/risole-carne.jpg</li>
+          <li><a href="https://unsplash.com/s/photos/meat-pie" target="_blank" rel="noopener">Unsplash · busca "meat pie"</a> — produtos/esfiha-carne.jpg</li>
+          <li><a href="https://unsplash.com/es/s/fotos/kibbeh" target="_blank" rel="noopener">Unsplash · busca "kibbeh"</a> — produtos/kibe-frito.jpg</li>
+          <li><a href="https://unsplash.com/photos/a-tray-of-baked-goods-MrBs6pffXw8" target="_blank" rel="noopener">Unsplash · MrBs6pffXw8</a> — produtos/kibe-assado.jpg e combo assados</li>
+          <li><a href="https://unsplash.com/photos/fried-cheese-balls-with-a-side-salad-aGlUsmnSRds" target="_blank" rel="noopener">Unsplash · aGlUsmnSRds</a> — produtos/bolinho-de-queijo.jpg</li>
+          <li><a href="https://unsplash.com/s/photos/sausage-roll" target="_blank" rel="noopener">Unsplash · busca "sausage roll"</a> — produtos/enroladinho-salsicha.jpg</li>
+          <li><a href="https://unsplash.com/es/s/fotos/fruit-dessert" target="_blank" rel="noopener">Unsplash · busca "fruit dessert"</a> — produtos/panna-cotta.jpg</li>
+          <li><a href="https://unsplash.com/pt-br/s/fotografias/p%C3%A3o-de-queijo" target="_blank" rel="noopener">Unsplash · busca "pão de queijo"</a> — produtos/pao-de-queijo.jpg</li>
+          <li><a href="https://unsplash.com/pt-br/s/fotografias/doce" target="_blank" rel="noopener">Unsplash · busca "doce"</a> — produtos/sonho-brigadeiro.jpg e combo doce</li>
+          <li><a href="https://unsplash.com/photos/berry-pies-Nwb9LRfG0zQ" target="_blank" rel="noopener">Unsplash · Nwb9LRfG0zQ</a> — produtos/tortinha-frutas-vermelhas.jpg</li>
+          <li><a href="https://unsplash.com/pt-br/s/fotografias/banana-da-terra-frita" target="_blank" rel="noopener">Unsplash · busca "banana-da-terra frita"</a> — produtos/pastel-de-banana.jpg</li>
+          <li><a href="https://unsplash.com/photos/a-display-of-pastries-mA0w6PZEsYw" target="_blank" rel="noopener">Unsplash · mA0w6PZEsYw</a> — produtos/pastel-floresta.jpg</li>
+          <li><a href="https://unsplash.com/es/s/fotos/pastel-de-frutos-rojos" target="_blank" rel="noopener">Unsplash · busca "pastel de frutos rojos"</a> — produtos/bolo-red-velvet.jpg e combo bolo + café</li>
+          <li><a href="https://unsplash.com/pt-br/s/fotografias/latas-de-refrigerante" target="_blank" rel="noopener">Unsplash · busca "latas de refrigerante"</a> — produtos/refrigerante-lata.jpg e combo kibe + refrigerante</li>
+          <li><a href="https://unsplash.com/pt-br/s/fotografias/suco-de-laranja" target="_blank" rel="noopener">Unsplash · busca "suco de laranja"</a> — produtos/suco-laranja.jpg</li>
+          <li><a href="https://unsplash.com/pt-br/s/fotografias/copo-de-%C3%A1gua" target="_blank" rel="noopener">Unsplash · busca "copo de água"</a> — produtos/agua-gas.jpg</li>
+          <li><a href="https://unsplash.com/pt-br/fotografias/uma-xicara-de-cafe-fumegante-em-uma-mesa-RfKThOxhuqs" target="_blank" rel="noopener">Unsplash · RfKThOxhuqs</a> — produtos/cafe-quente.jpg e combo lanche da tarde</li>
+        </ul>
+      </details>
+      <!-- CREDITS:END -->
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> <strong>Aurora Salgados</strong>. Todos os direitos reservados.</span>
+        <span>Feito com carinho para matar a sua fome.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== Botão flutuante do WhatsApp (desktop) ===================== -->
+  <a class="wa-float" data-wa href="https://wa.me/5511999990000" target="_blank" rel="noopener" aria-label="Tirar dúvidas pelo WhatsApp">
+    <svg class="ico" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+  </a>
+
+  <!-- ===================== Barra inferior (celular) ===================== -->
+  <div class="mobile-bar" role="region" aria-label="Sacola e contato">
+    <a class="mobile-wa" data-wa href="https://wa.me/5511999990000" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+      <svg class="ico" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+    </a>
+    <button class="mobile-bag" id="mobile-bag" type="button" aria-label="Ver sacola" aria-haspopup="dialog" aria-controls="bag-drawer">
+      <span class="mobile-bag-left">
+        <svg class="ico" aria-hidden="true"><use href="#i-bag"></use></svg>
+        <span>Ver sacola <span id="mobile-count">0 itens</span></span>
+      </span>
+      <span class="mobile-bag-total" id="mobile-total">R$ 0,00</span>
+    </button>
+  </div>
+
+  <!-- ===================== Sacola (drawer lateral) ===================== -->
+  <div class="bag-overlay" id="bag-overlay" hidden></div>
+  <aside class="bag-drawer" id="bag-drawer" role="dialog" aria-modal="true" aria-labelledby="bag-title" hidden>
+    <div class="bag-head">
+      <h2 id="bag-title">Sua sacola <span id="bag-head-count" aria-hidden="true">0</span></h2>
+      <button class="bag-close" id="bag-close" type="button" aria-label="Fechar sacola">
+        <svg class="ico" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+    </div>
+
+    <div class="bag-body">
+      <ul class="bag-items" id="bag-items" aria-label="Itens na sacola"></ul>
+
+      <div class="bag-empty" id="bag-empty">
+        <span class="empty-icon" aria-hidden="true"><svg class="ico" aria-hidden="true"><use href="#i-bag"></use></svg></span>
+        <strong>Sua sacola está vazia</strong>
+        <p>Escolha um salgado quentinho, um doce, uma bebida ou um combo — os itens ficam guardados aqui.</p>
+        <button class="btn btn-dark" type="button" id="bag-keep">Explorar o cardápio</button>
+      </div>
+    </div>
+
+    <div class="bag-foot" id="bag-foot" hidden>
+      <div class="free-ship" id="free-ship">
+        <p id="free-ship-text">Faltam <strong>R$ 199,00</strong> para o <strong>frete grátis</strong>.</p>
+        <div class="ship-bar" aria-hidden="true"><i id="ship-bar"></i></div>
+        <p class="ship-note">O frete grátis vale para o pedido inteiro: some salgados, doces, bebidas e combos.</p>
+      </div>
+
+      <label class="field" for="bag-name">
+        <span>Seu nome (opcional)</span>
+        <input type="text" id="bag-name" name="nome" autocomplete="given-name" maxlength="60" placeholder="Como podemos te chamar?">
+      </label>
+
+      <label class="field" for="bag-when">
+        <span>Entrega ou retirada? (opcional)</span>
+        <input type="text" id="bag-when" name="entrega" autocomplete="off" maxlength="100" placeholder="Ex.: entregar na Rua das Flores, 120 — ou retirar às 19h">
+      </label>
+
+      <p class="bag-savings" id="bag-savings" hidden></p>
+
+      <div class="bag-subtotal">
+        <span>Subtotal</span>
+        <strong id="bag-subtotal">R$ 0,00</strong>
+      </div>
+      <p class="bag-subtotal-note">Endereço, prazo de entrega, frete e forma de pagamento são combinados com a nossa equipe pelo WhatsApp. Nenhum pagamento é feito neste site.</p>
+
+      <a class="btn btn-wa btn-block checkout-btn" id="checkout" href="https://wa.me/5511999990000" target="_blank" rel="noopener">
+        <svg class="ico" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+        <span>Finalizar pelo WhatsApp</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- ===================== Aviso flutuante ===================== -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
